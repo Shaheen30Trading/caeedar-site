@@ -22,45 +22,6 @@
     },
     {
       "photos": [
-        "/img/uploads/319-1.jpg",
-        "/img/uploads/319-2.jpg",
-        "/img/uploads/319-3.jpg",
-        "/img/uploads/319-4.jpg",
-        "/img/uploads/319-5.jpg",
-        "/img/uploads/319-6.jpg",
-        "/img/uploads/319-7.jpg",
-        "/img/uploads/319-8.jpg",
-        "/img/uploads/319-9.jpg",
-        "/img/uploads/319-10.jpg",
-        "/img/uploads/319-11.jpg",
-        "/img/uploads/319-12.jpg",
-        "/img/uploads/319-13.jpg",
-        "/img/uploads/319-14.jpg",
-        "/img/uploads/319-15.jpg",
-        "/img/uploads/319-16.jpg"
-      ],
-      "barrierFree": false,
-      "unit": "319",
-      "price": 1990,
-      "plan": "/img/uploads/unit-319-layout-325-university-ave-w-cobourg.jpg",
-      "sqft": 665,
-      "planThumb": "",
-      "availableNow": false,
-      "bath": 1,
-      "label": "1 Bedroom + Den ",
-      "availableDate": "2026-11-01",
-      "type": "1bd",
-      "description": "A bright third floor south facing suite with an open living and kitchen area and tall windows, a short walk from the beach and King Street.\n\nCAEEDAR is a new geothermal rental building at 325 University Ave W in downtown Cobourg, an hour east of Toronto. Victoria Park Beach, the harbour and the shops on King Street are a short walk away.",
-      "features": {
-        "utilitiesIncluded": true,
-        "laundry": false,
-        "kitchen": true,
-        "centralAir": true,
-        "tallWindows": true
-      }
-    },
-    {
-      "photos": [
         "/img/uploads/409-1.jpg",
         "/img/uploads/409-2.jpg",
         "/img/uploads/409-3.jpg",
@@ -88,6 +49,28 @@
       "availableDate": "2026-11-01",
       "type": "studio",
       "description": "An open studio with tall windows and a full kitchen. Simple, bright and easy to keep, a short walk from the beach and King Street.\n\nCAEEDAR is a new geothermal rental building at 325 University Ave W in downtown Cobourg, an hour east of Toronto. Victoria Park Beach, the harbour and the shops on King Street are a short walk away.",
+      "features": {
+        "utilitiesIncluded": true,
+        "laundry": false,
+        "kitchen": true,
+        "centralAir": true,
+        "tallWindows": true
+      }
+    },
+    {
+      "photos": [
+        "/img/uploads/unit-402-layout-325-university-ave-w-cobourg.jpg"
+      ],
+      "barrierFree": false,
+      "unit": "402 ",
+      "price": 2140,
+      "sqft": 602,
+      "availableNow": false,
+      "bath": 1,
+      "label": "1 Bedroom + Den ",
+      "availableDate": "2027-01-01",
+      "type": "1bd",
+      "description": "A bright suite with an open living and kitchen area and tall windows, a short walk from the beach and King Street.\n\nCAEEDAR is a new geothermal rental building at 325 University Ave W in downtown Cobourg, an hour east of Toronto. Victoria Park Beach, the harbour and the shops on King Street are a short walk away.",
       "features": {
         "utilitiesIncluded": true,
         "laundry": false,
